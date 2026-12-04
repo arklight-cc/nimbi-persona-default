@@ -1,0 +1,14 @@
+{
+  "name": "@arklight/nimbi-persona-default",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "ja",
+    "en"
+  ],
+  "scripts": {
+    "prepare": "git config core.hooksPath .githooks",
+    "check:private": "node scripts/check-private.mjs"
+  }
+}
