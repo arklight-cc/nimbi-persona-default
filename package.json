@@ -10,5 +10,6 @@
   "scripts": {
     "prepare": "git config core.hooksPath .githooks",
     "check:private": "node scripts/check-private.mjs"
-  }
+  },
+  "license": "MIT"
 }
